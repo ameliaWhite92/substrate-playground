@@ -1,6 +1,6 @@
 kind: Service
 apiVersion: v1
 metadata:
-  name: service
+  name: ingress-nginx
 spec:
   loadBalancerIP: 34.69.4.59
